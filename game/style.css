@@ -1,0 +1,37 @@
+/* Mira & the Lantern of Tides — page chrome around the canvas. The game itself
+   is drawn on the canvas; this file only centres it and keeps it readable. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0b1026;
+  overflow: hidden;
+}
+
+#stage {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+#game {
+  width: min(100vw, 160vh);
+  height: auto;
+  max-height: calc(100vh - 34px);
+  aspect-ratio: 1280 / 800;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 0 0 1px #2c3a6e, 0 18px 60px rgba(0, 0, 0, 0.65);
+  cursor: default;
+  background: #16204a;
+}
+
+#hint {
+  color: #8fa3d9;
+  font: 13px/1.4 Georgia, "Times New Roman", serif;
+  letter-spacing: 0.04em;
+  user-select: none;
+}
